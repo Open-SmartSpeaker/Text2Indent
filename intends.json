@@ -1,0 +1,28 @@
+{
+  "setVolume": {
+    "name": "Громкость",
+    "desc": "Громкость колонки",
+    "slots": {
+      "volume": {
+        "type": "number",
+        "min": "0",
+        "max": "10"
+      }
+    },
+    "run": {
+      "type": "setVolume",
+      "variable": [
+        {
+          "type": "volume",
+          "valueType": "variable",
+          "value": "volume"
+        }
+      ]
+    },
+    "aliases": [
+      "Поставь громкость на {volume}",
+      "Громкость {volume}",
+      "Громкость на {volume}"
+    ]
+  }
+}
